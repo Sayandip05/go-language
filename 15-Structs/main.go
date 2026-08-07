@@ -1,3 +1,7 @@
+// A struct in Go is a user-defined data type that groups related data of different
+// types together under one name. It is commonly used to represent a real-world
+// entity such as a User, Product, Employee, or Order.
+
 package main
 
 import "fmt"

@@ -4,6 +4,10 @@
 // Functions that can fail return an error value, allowing the caller to decide how to handle it.
 // This makes the control flow easier to understand and avoids hidden exception paths.
 
+// Go uses explicit error handling: functions commonly return an error value along with
+// their result, and the caller is expected to check whether the error is nil and decide
+// what to do if an error occurred.
+
 package main
 
 import (
